@@ -1,34 +1,33 @@
-# Commit message template (Conventional Commits)
-# Format:
-#   type(scope): short summary
+# 提交信息模板（Conventional Commits）
+# 格式：
+#   type(scope): 简短摘要
 #
-# Allowed types:
-#   feat     New feature
-#   fix      Bug fix
-#   refactor Code change without behavior change
-#   perf     Performance improvement
-#   test     Add or update tests
-#   docs     Documentation only
-#   build    Build system or dependencies
-#   ci       CI/CD changes
-#   chore    Maintenance changes
-#   revert   Revert a commit
+# type 建议：
+#   feat     新功能
+#   fix      缺陷修复
+#   refactor 重构（不改变外部行为）
+#   perf     性能优化
+#   test     测试相关
+#   docs     文档修改
+#   build    构建系统或依赖变更
+#   ci       CI/CD 相关
+#   chore    维护性改动
+#   revert   回滚提交
 #
-# Examples:
-#   feat(input): add dodge action mapping
-#   fix(ui): prevent null pointer in login menu
+# 示例：
+#   feat(input): 增加闪避输入动作
+#   fix(ui): 修复登录菜单空指针
 #
-# Optional body (recommended for non-trivial changes):
-# Why:
-# - What problem this change solves.
+# 可选正文（建议中等及以上改动填写）：
+# 背景：
+# - 说明这个改动要解决的问题。
 #
-# What:
-# - Key implementation details.
+# 改动：
+# - 说明关键实现点。
 #
-# Validation:
-# - Build/test/manual verification done.
+# 验证：
+# - 说明已完成的构建/测试/手动验证。
 #
-# Optional footer:
-# BREAKING CHANGE: <describe impact>
+# 可选尾注：
+# BREAKING CHANGE: <描述破坏性变更影响>
 # Closes: #<issue>
-
