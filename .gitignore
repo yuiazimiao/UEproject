@@ -1,0 +1,28 @@
+# Unreal Engine generated folders
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+
+# IDE folders
+.vs/
+.idea/
+
+# Visual Studio generated files
+*.VC.db
+*.VC.opendb
+*.suo
+*.opensdf
+*.sdf
+*.pdb
+*.obj
+*.ipch
+
+# Rider / JetBrains
+*.sln.iml
+
+# Build artifacts
+*.log
+
+# Optional generated solution/project files
+*.sln
